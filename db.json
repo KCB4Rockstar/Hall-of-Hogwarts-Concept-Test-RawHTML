@@ -1,0 +1,27 @@
+{
+	"lobbies":{
+		"uid1": {
+			"passcode": "jpjw",
+			"board": [{}, {}, {}, ...],
+			"highlighted": ["t1", "t13", "t33"],
+			"selected": ["t14"],
+			"players": {
+				"pid1": {
+					"avatar": "",
+					"position": 1,
+					"schedule": [3,6,5,0,1,2,4],
+					"schedulePos": 4,
+					"cards": [1, 2, 3, 4, 5, 6, 7, 8, 9, 0, 1, 2, 3],
+					"modifiers": 0,
+					"name": "ya boi",
+					"ready": 0
+				},
+				...
+			},
+			"status": {
+				"playerTurn": 2,
+				"numPlayers": 3,
+			}
+		}
+	}
+}

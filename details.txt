@@ -1,0 +1,23 @@
+Classrooms - 7
+Star - 1
+4 way - 4
+3 way - 7
+2 way - 7
+corner - 7
+
+Flip or Rotate 5 tiles (3)
+cancel a class (2)
+shuffle 5 face up tiles (3)
+swap two tiles(2)
+swap 2 players (3)
+swap schedule (4)
+lose a turn (2)
+take another turn (1)
+repeat a class (1)
+corner 1 (1)
+corner 2 (1)
+corner 3 (1)
+corner 4 (1)
+
+33 tiles
+25 event cards
